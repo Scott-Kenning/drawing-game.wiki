@@ -1,16 +1,1 @@
-- [ ] Design Decisions
-- [ ] Trade Offs
-- [ ] Codebase
-- [ ] Third Party Code
-
-* SocketIO for sending SVGs and chat messages
-  * Was going to use YJS, but we decided against it because ...
-  * SocketIO allows for low-level socket programming, giving us full control of the application
-
-* React and Vite
-  * Using frontend frameworks allows us to create smooth, interactive
-  * 
-
-* Canvas board
-
-
+This is the Drawing Game's wiki. To learn more about the project, please read the `readme.md` in the root of the repo.
